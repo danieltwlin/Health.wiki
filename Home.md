@@ -1,4 +1,4 @@
-# 清痰潤肺
+# [清痰潤肺](https://github.com/danieltwlin/Health/wiki/%E6%B8%85%E7%97%B0%E6%BD%A4%E8%82%BA)
 
 # 減重
 
