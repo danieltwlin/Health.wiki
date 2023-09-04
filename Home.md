@@ -1,6 +1,6 @@
 # [清痰潤肺](https://github.com/danieltwlin/Health/wiki/%E6%B8%85%E7%97%B0%E6%BD%A4%E8%82%BA)
 
-# [改善濕熱]()
+# [改善濕熱](https://github.com/danieltwlin/Health/wiki/%E6%94%B9%E5%96%84%E6%BF%95%E7%86%B1)
 
 # 減重
 
